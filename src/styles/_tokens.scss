@@ -1,0 +1,180 @@
+/**
+ * Design tokens — single source of truth (Palette B, cba-theme).
+ * Only this file defines raw color values; components use var(--token).
+ */
+
+:root {
+  /* Primitives */
+  --cba-slate: #1e293b;
+  --cba-slate-light: #334155;
+  --cba-slate-300: #cbd5e1;
+  --cba-slate-900: #0f172a;
+  --cba-teal: #0d9488;
+  --cba-teal-dark: #0f766e;
+  --cba-amber: #d97706;
+  --cba-amber-hover: #b45309;
+  --cba-teal-bright: #5eead4;
+  --cba-teal-bright-hover: #99f6e4;
+  --cba-teal-ui: #2ee3b0;
+  --cba-white: #ffffff;
+  --cba-nav-gradient-end: #151f2e;
+  --cba-badge-tint: #ecfeff;
+
+  /* Alpha overlays (light) */
+  --cba-white-a06: rgba(255, 255, 255, 0.06);
+  --cba-white-a07: rgba(255, 255, 255, 0.07);
+  --cba-white-a12: rgba(255, 255, 255, 0.12);
+  --cba-white-a35: rgba(255, 255, 255, 0.35);
+  --cba-white-a88: rgba(255, 255, 255, 0.88);
+  --cba-white-a96: rgba(255, 255, 255, 0.96);
+  --cba-teal-a08: rgba(13, 148, 136, 0.08);
+  --cba-teal-a12: rgba(13, 148, 136, 0.12);
+  --cba-teal-a42: rgba(13, 148, 136, 0.42);
+  --cba-teal-a45: rgba(13, 148, 136, 0.45);
+  --cba-slate-a15: rgba(30, 41, 59, 0.15);
+  --cba-teal-focus-a35: rgba(13, 148, 136, 0.35);
+
+  /* Semantic — light */
+  --cba-primary: var(--cba-slate);
+  --cba-secondary: var(--cba-teal);
+  --cba-accent: var(--cba-amber);
+
+  --bg-body: var(--cba-white);
+  --bg-surface: #f1f5f9;
+  --bg-elevated: var(--cba-white);
+  --text-primary: var(--cba-slate);
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border-color: #e2e8f0;
+  --divider-color: var(--border-color);
+  --card-bg: var(--cba-white);
+  --footer-bg: var(--cba-slate);
+  --navbar-bg: var(--cba-slate);
+  --badge-bg: var(--cba-badge-tint);
+  --badge-text: var(--cba-teal-dark);
+
+  --shadow-sm: 0 2px 4px rgba(30, 41, 59, 0.08);
+  --shadow-base: 0 4px 12px rgba(30, 41, 59, 0.1);
+  --shadow-lg: 0 8px 24px rgba(30, 41, 59, 0.12);
+  --shadow-nav: 0 4px 24px var(--cba-slate-a15);
+
+  /* Layout & sizing */
+  --layout-container-max: 1240px;
+  --layout-nav-inner-max: 1200px;
+  --layout-catalog-max: 1100px;
+  --layout-catalog-detail-max: 1240px;
+  --layout-container-pad-x: 15px;
+  --layout-nav-offset-top: 4.25rem;
+  --layout-sticky-below-nav: 5.5rem;
+  --size-logo-height: 40px;
+  --size-logo-max-width: 260px;
+  --footer-padding-y: 80px;
+  --footer-padding-y-compact: 40px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  --font-family-base: 'Inter', 'IBM Plex Sans', Arial, sans-serif;
+  --font-size-base: 1rem;
+
+  /* MFE aliases */
+  --cba-text-on-dark: var(--cba-white);
+  --cba-page-bg: var(--bg-body);
+  --cba-surface: var(--bg-surface);
+  --cba-card-bg: var(--card-bg);
+  --cba-card-muted-bg: var(--bg-surface);
+  --cba-text-primary: var(--text-primary);
+  --cba-text-secondary: var(--text-secondary);
+  --cba-text-muted: var(--text-muted);
+  --cba-border: var(--border-color);
+  --cba-border-strong: var(--cba-slate-300);
+  --cba-accent-strong: var(--cba-teal-dark);
+  --cba-footer-bg: var(--footer-bg);
+  --cba-footer-text: var(--cba-white);
+  --cba-badge-bg: var(--badge-bg);
+  --cba-warning-text: var(--cba-amber-hover);
+  --cba-shadow-sm: var(--shadow-sm);
+  --cba-shadow-base: var(--shadow-base);
+  --cba-shadow-lg: var(--shadow-lg);
+  --cba-shadow-nav: var(--shadow-nav);
+
+  /* Nav — light */
+  --cba-nav-gradient-start: var(--cba-slate);
+  --cba-nav-border: var(--cba-white-a07);
+  --cba-nav-link: var(--cba-white-a88);
+  --cba-nav-link-hover-bg: var(--cba-white-a06);
+  --cba-nav-actions-border: var(--cba-white-a12);
+  --cba-nav-login-border: var(--cba-white-a88);
+  --cba-nav-login-text: var(--cba-white-a96);
+  --cba-switch-track: var(--cba-white-a35);
+  --cba-switch-thumb: var(--cba-white);
+  --cba-switch-focus: var(--cba-teal-focus-a35);
+
+  /* Catalog interaction */
+  --cba-check-hover-border: var(--cba-teal-a45);
+  --cba-check-hover-bg: var(--cba-teal-a08);
+  --cba-card-hover-border: var(--cba-teal-a42);
+  --cba-card-hover-shadow: var(--shadow-lg);
+}
+
+[data-theme='dark'] {
+  --cba-primary: #cbd5e1;
+  --cba-secondary: #2dd4bf;
+  --cba-accent: #fbbf24;
+
+  --bg-body: #0b0f14;
+  --bg-surface: #0b0f14;
+  --bg-elevated: #0b0f14;
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b3c0;
+  --text-muted: #7c8796;
+  --border-color: #2a3544;
+  --divider-color: var(--border-color);
+  --card-bg: var(--bg-body);
+  --footer-bg: var(--bg-body);
+  --navbar-bg: var(--bg-body);
+  --badge-bg: rgba(45, 212, 191, 0.12);
+  --badge-text: var(--cba-teal-bright);
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-base: 0 6px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-nav: none;
+
+  --cba-page-bg: var(--bg-body);
+  --cba-surface: var(--bg-surface);
+  --cba-card-bg: var(--card-bg);
+  --cba-card-muted-bg: var(--bg-body);
+  --cba-text-primary: var(--text-primary);
+  --cba-text-secondary: var(--text-secondary);
+  --cba-text-muted: var(--text-muted);
+  --cba-border: var(--border-color);
+  --cba-border-strong: var(--cba-slate-light);
+  --cba-accent-strong: var(--badge-text);
+  --cba-footer-bg: var(--footer-bg);
+  --cba-footer-text: var(--text-secondary);
+  --cba-badge-bg: var(--badge-bg);
+  --cba-warning-text: var(--cba-accent);
+  --cba-shadow-sm: var(--shadow-sm);
+  --cba-shadow-base: var(--shadow-base);
+  --cba-shadow-lg: var(--shadow-lg);
+  --cba-shadow-nav: var(--shadow-nav);
+
+  --cba-nav-gradient-start: var(--bg-body);
+  --cba-nav-gradient-end: var(--bg-body);
+  --cba-nav-border: var(--border-color);
+  --cba-nav-link: var(--text-primary);
+  --cba-nav-link-hover-bg: rgba(45, 212, 191, 0.12);
+  --cba-nav-actions-border: var(--border-color);
+  --cba-nav-login-border: rgba(148, 163, 184, 0.55);
+  --cba-nav-login-text: var(--text-primary);
+  --cba-switch-track: rgba(148, 163, 184, 0.45);
+  --cba-switch-thumb: var(--cba-white);
+  --cba-switch-focus: rgba(45, 212, 191, 0.22);
+
+  --cba-check-hover-border: var(--cba-secondary);
+  --cba-check-hover-bg: var(--badge-bg);
+  --cba-card-hover-border: rgba(45, 212, 191, 0.45);
+  --cba-card-hover-shadow: none;
+}

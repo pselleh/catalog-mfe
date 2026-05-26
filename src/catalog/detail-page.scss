@@ -1,0 +1,876 @@
+/* Course / program detail — professional layout (main + sticky enroll sidebar) */
+
+.cba-catalog-page--detail {
+  padding-top: 1.5rem;
+
+  .cba-catalog-page__breadcrumb {
+    margin-bottom: 1.5rem;
+
+    a {
+      color: var(--cba-text-muted);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+
+      &:hover {
+        color: var(--cba-teal-dark);
+      }
+    }
+  }
+
+  .cba-catalog-page__detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 320px);
+    gap: 2rem 2.5rem;
+    align-items: start;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+  }
+
+  .cba-catalog-page__detail-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+  }
+
+  .cba-catalog-page__detail-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: 1.75rem 1.85rem;
+    background: var(--cba-card-bg);
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--cba-shadow-sm);
+    box-sizing: border-box;
+  }
+
+  .cba-catalog-page__detail-sidebar-card {
+    background: var(--cba-card-bg);
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--cba-shadow-base);
+    overflow: hidden;
+  }
+
+  .cba-catalog-page__detail-sidebar-media {
+    overflow: hidden;
+    background: var(--cba-card-muted-bg);
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+  }
+
+  .cba-catalog-page__detail-title {
+    margin: 0 0 0.5rem;
+
+    .cba-catalog-page__detail-meta + & {
+      margin-top: 0.75rem;
+    }
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--cba-text-primary);
+    line-height: 1.15;
+  }
+
+  .cba-catalog-page__detail-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0 0 1rem;
+
+    .cba-catalog-page__meta-item {
+      background: var(--cba-badge-bg);
+      border: 1px solid var(--cba-teal-a42);
+      color: var(--badge-text);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.65rem;
+      line-height: 1.25;
+      border-radius: var(--radius-pill);
+    }
+  }
+
+  .cba-catalog-page__detail-availability {
+    margin: 0 0 0.65rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    &--open {
+      color: var(--cba-teal-dark);
+    }
+
+    &--waitlist {
+      color: var(--cba-amber-hover);
+    }
+  }
+
+  .cba-catalog-page__detail-lead {
+    margin: 0;
+    color: var(--cba-text-secondary);
+    line-height: 1.7;
+    font-size: 1.0625rem;
+  }
+
+  .cba-catalog-page__detail-about-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cba-catalog-page__detail-video-embedded {
+    margin: 0;
+  }
+
+  .cba-catalog-page__detail-credit-highlight {
+    margin: 0;
+    padding: 0.85rem 1rem;
+    background: var(--cba-badge-bg);
+    border-left: 3px solid var(--cba-teal);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.55;
+    color: var(--cba-text-primary);
+  }
+
+  .cba-catalog-page__detail-credit-highlight-label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cba-text-muted);
+  }
+
+  .cba-catalog-page__detail-main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .cba-catalog-page__detail-about {
+    margin-top: 2.75rem;
+    padding-top: 2.75rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-about-title,
+  .cba-catalog-page__detail-blocks-title {
+    margin: 0 0 1.15rem;
+    font-size: 1.375rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--cba-text-primary);
+    line-height: 1.25;
+  }
+
+  .cba-catalog-page__detail-blocks {
+    margin-top: 2.75rem;
+    padding-top: 2.75rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-blocks-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .cba-catalog-page__detail-content-section {
+    margin: 0;
+  }
+
+  .cba-catalog-page__detail-content-section-title {
+    margin: 0 0 0.85rem;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: var(--cba-text-primary);
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+
+  .cba-catalog-page__detail-content-section-body {
+    color: var(--cba-text-secondary);
+    line-height: 1.7;
+    font-size: 0.9375rem;
+  }
+
+  .cba-catalog-page__detail-prose {
+    color: var(--cba-text-secondary);
+    line-height: 1.75;
+    font-size: 1.0625rem;
+  }
+
+  .cba-catalog-page__detail-html {
+    margin: 0;
+    color: inherit;
+    line-height: inherit;
+    font-size: inherit;
+
+    h2,
+    h3,
+    h4 {
+      margin: 1.75rem 0 0.5rem;
+      color: var(--cba-text-primary);
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    h2 {
+      font-size: 1.125rem;
+    }
+
+    h3 {
+      font-size: 1.0625rem;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 1.15rem;
+      padding-left: 1.35rem;
+    }
+
+    li + li {
+      margin-top: 0.4rem;
+    }
+  }
+
+  .cba-catalog-page__detail-html p {
+    margin: 0 0 1.15rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .cba-catalog-page__detail-extended {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .cba-catalog-page__detail-about-intro + .cba-catalog-page__detail-prose .cba-catalog-page__detail-html {
+    margin-top: 0;
+  }
+
+  .cba-catalog-page__detail-html + .cba-catalog-page__detail-extended {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-extended-note {
+    margin: 0;
+    color: var(--cba-text-secondary);
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  .cba-catalog-page__detail-spec-caption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .cba-catalog-page__detail-spec-table-wrap {
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--cba-card-bg);
+    box-shadow: var(--cba-shadow-sm);
+  }
+
+  .cba-catalog-page__detail-spec-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    border: 0;
+    font-size: 0.9375rem;
+    background: transparent;
+  }
+
+  .cba-catalog-page__detail-spec-row {
+    border-bottom: 1px solid var(--cba-border);
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  .cba-catalog-page__detail-spec-label {
+    width: 38%;
+    min-width: 9.5rem;
+    max-width: 12.5rem;
+    padding: 0.8rem 1rem;
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.45;
+    text-align: left;
+    vertical-align: top;
+    color: var(--cba-text-muted);
+    background: var(--cba-card-muted-bg);
+    border-right: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-spec-value {
+    padding: 0.8rem 1.1rem;
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--cba-text-primary);
+    vertical-align: top;
+
+    a {
+      color: var(--cba-teal-dark);
+      font-weight: 600;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .cba-catalog-page__detail-spec-inline-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+
+    li {
+      margin: 0;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-pill);
+      background: var(--cba-card-muted-bg);
+      border: 1px solid var(--cba-border);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--cba-text-secondary);
+    }
+  }
+
+  .cba-catalog-page__detail-spec-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-table,
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-table tbody,
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-row,
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-label,
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-value {
+      display: block;
+      width: 100%;
+    }
+
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-label {
+      max-width: none;
+      border-right: none;
+      border-bottom: 1px solid var(--cba-border);
+      padding-bottom: 0.45rem;
+    }
+
+    .cba-catalog-page__detail-spec-table-wrap .cba-catalog-page__detail-spec-value {
+      padding-top: 0.55rem;
+    }
+
+    .cba-catalog-page__detail-syllabus-table-wrap thead {
+      display: none;
+    }
+  }
+
+  .cba-catalog-page__detail-outcomes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--cba-card-bg);
+    box-shadow: var(--cba-shadow-sm);
+
+    li {
+      position: relative;
+      margin: 0;
+      padding: 0.85rem 1rem 0.85rem 2.35rem;
+      border-bottom: 1px solid var(--cba-border);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--cba-text-primary);
+      line-height: 1.5;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 1rem;
+        top: 1.15rem;
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 50%;
+        background: var(--cba-teal);
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  .cba-catalog-page__detail-panel {
+    background: var(--cba-card-bg);
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.65rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--cba-shadow-sm);
+  }
+
+  .cba-catalog-page__detail-panel-title {
+    margin: 0 0 1rem;
+    padding-left: 0.85rem;
+    border-left: 3px solid var(--cba-teal);
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--cba-text-primary);
+    letter-spacing: -0.01em;
+  }
+
+  .cba-catalog-page__detail-panel-body {
+    color: var(--cba-text-secondary);
+    line-height: 1.7;
+    font-size: 0.9375rem;
+  }
+
+  .cba-catalog-page__detail-list {
+    margin: 0;
+    padding-left: 1.15rem;
+    color: var(--cba-text-secondary);
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+
+    &--check {
+      list-style: none;
+      padding-left: 0;
+
+      li {
+        position: relative;
+        padding-left: 1.5rem;
+
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 0.45em;
+          width: 0.5rem;
+          height: 0.5rem;
+          border-radius: 50%;
+          background: var(--cba-teal);
+        }
+      }
+    }
+  }
+
+  .cba-catalog-page__detail-schedule {
+    margin: 0;
+    display: grid;
+    gap: 0;
+  }
+
+  .cba-catalog-page__detail-schedule-row {
+    display: grid;
+    grid-template-columns: 10rem 1fr;
+    gap: 1rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--cba-border);
+
+    &:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    @media (max-width: 640px) {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+
+    dt {
+      margin: 0;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--cba-text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    dd {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--cba-text-primary);
+      font-weight: 500;
+    }
+  }
+
+  .cba-catalog-page__detail-syllabus-table-wrap {
+    thead th {
+      padding: 0.65rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: left;
+      color: var(--cba-text-muted);
+      background: var(--cba-card-muted-bg);
+      border-bottom: 1px solid var(--cba-border);
+    }
+
+    thead th + th {
+      border-left: 1px solid var(--cba-border);
+    }
+  }
+
+  .cba-catalog-page__detail-syllabus-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+  }
+
+  .cba-catalog-page__detail-video-frame {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--cba-border);
+    background: var(--cba-card-muted-bg);
+    box-shadow: var(--cba-shadow-sm);
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
+
+  .cba-catalog-page__detail-video-link {
+    color: var(--cba-teal-dark);
+    font-weight: 600;
+  }
+
+  .cba-catalog-page__detail-instructors-section {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-instructor-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.85rem;
+  }
+
+  .cba-catalog-page__detail-instructor {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 1rem 1.1rem;
+    background: var(--cba-card-bg);
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--cba-shadow-sm);
+  }
+
+  .cba-catalog-page__detail-instructor-copy {
+    min-width: 0;
+  }
+
+  .cba-catalog-page__instructor-photo,
+  .cba-catalog-page__instructor-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-fit: cover;
+    background: var(--cba-badge-bg);
+  }
+
+  .cba-catalog-page__instructor-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--cba-teal-dark);
+  }
+
+  .cba-catalog-page__instructor-name {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--cba-text-primary);
+  }
+
+  .cba-catalog-page__detail-text {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--cba-text-secondary);
+  }
+
+  .cba-catalog-page__included-courses {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--cba-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--cba-card-bg);
+    box-shadow: var(--cba-shadow-sm);
+  }
+
+  .cba-catalog-page__included-course {
+    border-bottom: 1px solid var(--cba-border);
+    transition: background-color 0.15s ease;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:hover {
+      background: var(--cba-card-muted-bg);
+    }
+  }
+
+  .cba-catalog-page__included-course-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1rem;
+    text-decoration: none !important;
+    color: inherit;
+  }
+
+  .cba-catalog-page__included-course-title {
+    font-weight: 600;
+    color: var(--cba-text-primary);
+    font-size: 0.9375rem;
+  }
+
+  .cba-catalog-page__included-course-cta {
+    color: var(--cba-teal-dark);
+    font-weight: 700;
+  }
+
+  .cba-catalog-page__detail-sidebar {
+    min-width: 0;
+    position: sticky;
+    top: var(--layout-sticky-below-nav);
+    align-self: start;
+
+    @media (max-width: 991px) {
+      position: static;
+    }
+  }
+
+  .cba-catalog-page__detail-sidebar-enroll {
+    padding: 1.25rem 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-sidebar-body {
+    padding: 1.25rem 1.35rem 1.35rem;
+    border-top: 1px solid var(--cba-border);
+  }
+
+  .cba-catalog-page__detail-enroll-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 0;
+  }
+
+  .cba-catalog-page__detail-enroll-price-label {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cba-text-muted);
+    margin: 0;
+  }
+
+  .cba-catalog-page__detail-enroll-price-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--cba-text-primary);
+    line-height: 1.1;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .cba-catalog-page__detail-enroll-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 0.85rem 1.25rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.9375rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    border: none;
+    cursor: pointer;
+    background: var(--cba-amber);
+    color: var(--cba-text-on-dark) !important;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+    box-sizing: border-box;
+
+    &:hover {
+      background: var(--cba-amber-hover);
+      color: var(--cba-text-on-dark) !important;
+    }
+
+    &--outline {
+      background: transparent;
+      color: var(--cba-teal-dark) !important;
+      border: 2px solid var(--cba-teal);
+
+      &:hover {
+        background: var(--cba-teal-a08);
+        color: var(--cba-teal-dark) !important;
+      }
+    }
+  }
+
+  .cba-catalog-page__detail-enroll-status {
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--cba-teal-dark);
+    text-align: center;
+  }
+
+  .cba-catalog-page__detail-enroll-note {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.45;
+    color: var(--cba-text-muted);
+    text-align: center;
+  }
+
+  .cba-catalog-page__detail-credit-summary {
+    margin: 0 0 1rem;
+    padding: 0.75rem 0.85rem;
+    background: var(--cba-badge-bg);
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--cba-teal);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--cba-text-primary);
+    line-height: 1.5;
+  }
+
+  .cba-catalog-page__detail-facts {
+    margin: 0;
+  }
+
+  .cba-catalog-page__detail-fact {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--cba-border);
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    dt {
+      margin: 0;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--cba-text-muted);
+    }
+
+    dd {
+      margin: 0;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--cba-text-primary);
+      text-align: right;
+    }
+  }
+
+  .cba-catalog-page__detail-tag-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+
+    li {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-pill);
+      background: var(--cba-card-muted-bg);
+      border: 1px solid var(--cba-border);
+      color: var(--cba-text-secondary);
+    }
+  }
+}
